@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conta Outra, Vó!</title>
+<meta name="description" content="A Bíblia inteira, do começo ao fim, contada por uma vó de crochê. YouTube, Instagram e TikTok.">
+<meta property="og:title" content="Conta Outra, Vó!">
+<meta property="og:description" content="A Bíblia inteira, do começo ao fim, contada por uma vó de crochê.">
+<meta property="og:image" content="https://braaaaaaaga.github.io/vocontaoutra/cartao.jpg">
+<meta name="theme-color" content="#4f8f80">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root { --parede:#4f8f80; --malha:#468273; --creme:#fff6e4; --roxo:#43275c; --amarelo:#ffd652; --la:#e2cfa8; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body {
+    min-height:100vh; font-family:"Nunito", system-ui, sans-serif; color:var(--roxo); padding:40px 20px;
+    display:flex; justify-content:center; background-color:var(--parede);
+    /* pontos de malha, como a parede da sala da vó */
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='20'%3E%3Cpath d='M2 2 12 12 22 2M2 12 12 22 22 12M2 -8 12 2 22 -8' fill='none' stroke='%23468273' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E");
+  }
+  main { width:100%; max-width:440px; text-align:center; }
+  .foto { width:148px; height:148px; border-radius:50%; border:6px solid var(--creme); display:block; margin:0 auto; }
+  h1 { font-weight:900; font-size:34px; line-height:1.1; margin-top:16px; color:var(--amarelo); text-shadow:0 3px 0 var(--roxo), 2px 0 0 var(--roxo), -2px 0 0 var(--roxo), 0 -2px 0 var(--roxo), 2px 2px 0 var(--roxo), -2px 2px 0 var(--roxo); }
+  .bio { font-weight:800; color:#fff; font-size:17px; margin:12px auto 26px; max-width:330px; line-height:1.4; text-shadow:0 1px 3px rgba(40,20,55,.75); }
+  a.botao {
+    display:flex; align-items:center; gap:14px; text-decoration:none; color:var(--roxo); background:var(--creme);
+    border-radius:20px; padding:15px 20px; margin-bottom:16px; font-weight:900; font-size:18px;
+    outline:3px dashed var(--la); outline-offset:-8px; box-shadow:0 5px 0 rgba(40,20,55,.35);
+    transition:transform .1s;
+  }
+  a.botao:hover { transform:translateY(-2px); }
+  a.botao:active { transform:translateY(3px); }
+  a.botao:focus-visible { outline:4px solid var(--amarelo); outline-offset:3px; }
+  a.botao svg { width:30px; height:30px; flex:none; margin-left:4px; }
+  a.botao span { flex:1; text-align:left; }
+  a.botao small { display:block; font-weight:700; font-size:14px; opacity:.8; }
+  a.destaque { background:var(--amarelo); outline-color:#d9a91f; }
+</style>
+</head>
+<body>
+<main>
+  <img class="foto" src="foto.jpg" alt="A vó de crochê na poltrona vermelha com o neto ao lado">
+  <h1>Conta Outra, Vó!</h1>
+  <p class="bio">A Bíblia inteira, do começo ao fim, contada por uma vó de crochê 🧶</p>
+
+  <a class="botao destaque" href="https://www.youtube.com/@vocontaoutra">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+    <span>Assista às histórias<small>Todas em ordem, desde a Criação</small></span>
+  </a>
+
+  <a class="botao" href="https://www.instagram.com/vocontaoutra/">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+    <span>Instagram<small>@vocontaoutra</small></span>
+  </a>
+
+  <a class="botao" href="https://www.tiktok.com/@vocontaoutra">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9.1a7.4 7.4 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"/></svg>
+    <span>TikTok<small>@vocontaoutra</small></span>
+  </a>
+
+  <a class="botao" href="https://www.youtube.com/@vocontaoutra?sub_confirmation=1">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg>
+    <span>Inscreva-se no YouTube<small>@vocontaoutra</small></span>
+  </a>
+</main>
+</body>
+</html>
